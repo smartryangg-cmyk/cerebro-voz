@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="roxo">#7C5CFF</color>
+    <color name="fundo">#0F0F14</color>
+    <color name="card">#1A1A22</color>
+    <color name="branco">#FFFFFF</color>
+    <color name="cinza">#9A9AA8</color>
+    <color name="vermelho">#FF3B5C</color>
+    <color name="vermelho_escuro">#D92A4A</color>
+    <color name="verde">#34D399</color>
+    <color name="ambar">#FBBF24</color>
+    <color name="launcher_bg">#7C5CFF</color>
+</resources>

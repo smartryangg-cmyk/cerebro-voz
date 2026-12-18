@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Cerebro" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/roxo</item>
+        <item name="colorOnPrimary">@color/branco</item>
+        <item name="colorSecondary">@color/roxo</item>
+        <item name="colorOnSecondary">@color/branco</item>
+        <item name="colorSurface">@color/card</item>
+        <item name="colorOnSurface">@color/branco</item>
+        <item name="android:colorBackground">@color/fundo</item>
+        <item name="android:windowBackground">@color/fundo</item>
+        <item name="android:statusBarColor">@color/fundo</item>
+        <item name="android:navigationBarColor">@color/fundo</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.Cerebro.Transparente" parent="android:Theme.Translucent.NoTitleBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+</resources>

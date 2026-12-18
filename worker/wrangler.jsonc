@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "cerebro",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    // Teto de IA só deste app por dia (a conta tem 10 mil neurônios grátis/dia; sobra folga para os outros apps).
+    "LIMITE_DIARIO_NEURONIOS": "6000"
+  },
+  "ai": { "binding": "AI" },
+  "r2_buckets": [
+    { "binding": "AUDIOS", "bucket_name": "cerebro-audios" },
+    // Cofre do Obsidian: o plugin Remotely Save sincroniza esta pasta com o celular e o PC.
+    { "binding": "COFRE", "bucket_name": "cerebro-cofre" }
+  ],
+  "d1_databases": [{ "binding": "DB", "database_name": "cerebro-db", "database_id": "COLE-AQUI-O-ID-DO-SEU-D1" }],
+  // Processa a fila a cada minuto (áudios longos e reenvios).
+  "triggers": { "crons": ["* * * * *"] },
+  "observability": { "enabled": true }
+}
